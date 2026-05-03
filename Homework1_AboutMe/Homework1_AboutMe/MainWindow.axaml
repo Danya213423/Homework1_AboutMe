@@ -1,0 +1,42 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Homework1_AboutMe.MainWindow"
+        Title="Homework1_AboutMe"
+	    Width="300"
+	    Height="450"
+		CanResize="False">
+<Grid>
+	<StackPanel>
+		<TextBlock Text="Портфолио: Фарунцев"
+           Margin="0,20,0,0"
+           FontWeight="Bold"
+           HorizontalAlignment="Center" />
+		<TextBlock Text="Даниил "
+           FontSize="24"
+           FontWeight="Bold"
+           HorizontalAlignment="Center" />
+		<TextBlock Text="Студент 3 курса, люблю C# и котиков "/>
+		
+		<TextBlock Name="SecretText"
+		   Text="Секретов нет "
+           FontWeight="Bold"
+	       IsVisible="False"/>
+	</StackPanel>
+
+		<Button Content="Показать секрет"
+			Click="MyButton_Click"
+			VerticalAlignment="Bottom"
+            HorizontalAlignment="Left"
+            Margin="0,0,10,10" />
+	   <Button Content="Выход"
+			Click="Exit"
+			VerticalAlignment="Bottom"
+            HorizontalAlignment="Right"
+            Margin="0,0,10,10" />
+</Grid>
+		
+
+</Window>
